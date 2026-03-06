@@ -1,0 +1,20 @@
+# Stock Scout Pro - Requirements
+# Install with: pip install -r requirements.txt
+
+# Core GUI
+ttkbootstrap>=1.10.1
+
+# Data & Finance
+yfinance>=0.2.31
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Web scraping (for insider trading, short interest, news)
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# HTML parsing
+lxml>=4.9.0
+html5lib>=1.1
+
+# Note: sqlite3 is built-in to Python standard library

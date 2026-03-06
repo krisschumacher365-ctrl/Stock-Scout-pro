@@ -1,0 +1,70 @@
+# ══════════════════════════════════════════════════════
+# Stock Scout Pro - .gitignore
+# ══════════════════════════════════════════════════════
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Databases (contain real market data / personal predictions)
+*.db
+*.sqlite
+*.sqlite3
+
+# Data files (large, generated, personal)
+batch_results/
+breakout_alerts/
+cache/
+reports/
+performance_logs/
+automation_logs/
+ai_insights/
+backups/
+
+# Personal data and watchlists
+watchlist.json
+portfolio.json
+lunr_analysis.json
+
+# Prediction data (personal)
+predictions/
+
+# Backup source files
+*_backup_*.py
+
+# Session/status notes (dev artifacts)
+SESSION_CONTEXT.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Misc
+*.log
+*.bak
+_tmp.py
+temp_*.txt
+
+# Generated batch reports (HTML)
+batch_report_*.html
+
+# API key instructions (may contain keys)
+setup_api_key.txt

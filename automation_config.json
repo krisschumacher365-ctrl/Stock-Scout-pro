@@ -1,0 +1,14 @@
+{
+  "morning_scan_time": "09:32",
+  "evening_analysis_time": "20:45",
+  "weekly_validation_day": "Monday",
+  "weekly_validation_time": "08:00",
+  "enabled": true,
+  "email_notifications": false,
+  "email_address": null,
+  "scan_type": "prebreakout",
+  "continuous_mode": false,
+  "auto_refresh_tracker": true,
+  "scan_interval_minutes": 60,
+  "auto_ml_learning": true
+}
